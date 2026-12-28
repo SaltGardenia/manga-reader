@@ -4,6 +4,8 @@
 
 A self-hosted manga reader using Next.js and Google Drive. This repository contains source code and original demo images, not a manga library, user records, or credentials. See the [architecture plan](PLAN.md) and [license and content scope](#license-and-content).
 
+New contributors: start with the [offline contributor quickstart](CONTRIBUTING.md) — it runs without Drive, Neon, OAuth, or an account.
+
 ## Run locally
 
 1. Run `pnpm install --frozen-lockfile`, then `pnpm dev`, and open http://localhost:3000.

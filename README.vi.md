@@ -4,6 +4,8 @@
 
 Trình đọc manga tự lưu trữ, dùng Next.js và Google Drive. Repo chứa mã nguồn và ảnh demo tự tạo, không chứa kho truyện, dữ liệu tài khoản hay thông tin đăng nhập. Xem [kiến trúc](PLAN.vi.md) và [phạm vi cấp phép](#giấy-phép-và-nội-dung).
 
+Người mới đóng góp: xem [hướng dẫn đóng góp](CONTRIBUTING.md) (tiếng Anh) — chạy được mà không cần Drive, Neon, OAuth hay tài khoản.
+
 ## Chạy trên máy
 
 1. Chạy `pnpm install --frozen-lockfile`, rồi `pnpm dev` và mở http://localhost:3000.
